@@ -1,19 +1,10 @@
-# Weavien Public Homepage
+# Weavien 2.0 Public Preview website
 
-This repository contains the public Weavien landing page, user guides, and the GitHub Pages deployment workflow. **It does not contain the Weavien application source code.** The full application source is maintained separately in a private repository.
-## Weavien v0.7.0 Preview 2
+This repository hosts the approved Weavien 2.0 Public Preview website and Chinese user documentation through GitHub Pages. The Pages workflow deploys only the `website/` directory on `main`.
 
-Weavien 是一款面向 Markdown 写作与知识整理的 Windows 桌面应用。
+- Desktop application source: https://github.com/forrest-lan/Weavien
+- User documents: `website/docs/` and the online documentation index at https://forrest-lan.github.io/Weavien-Public-Homepage-flat/docs/
+- Windows: the 90.31 MiB Slim-RC is an accepted pending asset. No GitHub Release or public download is available yet.
+- License: this is a Public Preview under the restrictive Weavien Preview 1 License. It is not an open-source license and does not grant unrestricted redistribution or modification.
 
-### 本版本
-
-- Windows x64 便携版，解压后运行 `Weavien.exe`
-- 使用 pywebview 宿主桥接，不启动本地 HTTP 服务
-- 支持工作空间文件夹树与常用文件管理
-- 支持配置本地 AI 模型；模型文件不包含在此下载包中
-
-### 使用说明
-
-下载 ZIP 并解压到本地文件夹，然后运行 `Weavien.exe`。首次使用本地 AI 功能时，请在应用中配置模型文件。
-
-这是预览版本，欢迎反馈使用问题。
+The current site uses the new Weavien 2.0 design and official W mark. The previous remote homepage remains preserved in Git history and in the pre-update backup clone.

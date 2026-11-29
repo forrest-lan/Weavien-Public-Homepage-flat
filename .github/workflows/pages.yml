@@ -34,8 +34,8 @@ jobs:
           mkdir -p website/sponsor
           cp docs/sponsor/wechat.png website/sponsor/wechat.png
           cp docs/sponsor/alipay.png website/sponsor/alipay.png
-          cp favicon.ico website/favicon.ico
-          printf 'window.WEAVIEN_CONFIG = { repository: "%s", branch: "%s" };\n' "$GITHUB_REPOSITORY" "$GITHUB_REF_NAME" > website/repository.js
+          cp website/assets/brand/weavien-app.ico website/favicon.ico
+          printf 'window.WEAVIEN_CONFIG = { repository: "%s", branch: "%s" };\n' "forrest-lan/Weavien" "main" > website/repository.js
       - name: Upload homepage
         uses: actions/upload-pages-artifact@v4
         with:
